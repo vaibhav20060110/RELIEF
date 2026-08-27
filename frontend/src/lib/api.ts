@@ -1,4 +1,4 @@
-const API_BASE = 'http://localhost:4000/api';
+const API_BASE = 'https://relief-2.onrender.com/api';
 
 export type UserRole = 'citizen' | 'volunteer' | 'authority' | 'resource_manager';
 
